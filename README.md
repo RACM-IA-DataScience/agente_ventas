@@ -1,4 +1,4 @@
-# Agente Inteligente de Ventas
+﻿# Agente Inteligente de Ventas
 
 ![Stack](https://img.shields.io/badge/Stack-Python%20%7C%20LangGraph%20%7C%20Gemini-blue)
 ![Database](https://img.shields.io/badge/Database-PostgreSQL-blue)
@@ -54,9 +54,10 @@ Este proyecto implementa un agente conversacional avanzado para ventas utilizand
 
 5.  **Ejecutar el agente:**
     ```bash
-    python main.py
+    python src/main.py
     ```
 
 ## 📂 Estructura Principal
-*   `main.py`: Contiene la declaración del grafo de estados (StateGraph), la inicialización del modelo Gemini y la lógica del flujo conversacional.
-*   `test.py`: Pruebas de integración de herramientas o flujos de usuario.
+*   `src/main.py`: Contiene la declaración del grafo de estados (StateGraph), la inicialización del modelo Gemini y la lógica del flujo conversacional.
+*   `test/test.py`: Pruebas de integración de herramientas o flujos de usuario.
+

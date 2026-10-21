@@ -9,7 +9,8 @@ from langgraph.prebuilt import ToolNode, tools_condition
 from langgraph.checkpoint.memory import MemorySaver
 
 # 1. Carga de entorno y configuración del modelo
-load_dotenv()
+_env_path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), ".env")
+load_dotenv(dotenv_path=_env_path) if os.path.exists(_env_path) else load_dotenv()
 
 llm = ChatGoogleGenerativeAI(
     model="models/gemini-pro-latest",
