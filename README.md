@@ -1,4 +1,8 @@
-﻿# Agente Inteligente de Ventas
+<p align="center">
+  <img src="assets/banner.png" alt="RACM — Agente Inteligente de Ventas" width="100%" />
+</p>
+
+# Agente Inteligente de Ventas
 
 ![Stack](https://img.shields.io/badge/Stack-Python%20%7C%20LangGraph%20%7C%20Gemini-blue)
 ![Database](https://img.shields.io/badge/Database-PostgreSQL-blue)
